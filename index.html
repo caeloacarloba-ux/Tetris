@@ -203,7 +203,7 @@ $('go').onclick=()=>{state==='pause'?pause():start()};
 $('mute').onclick=()=>{mute=!mute;$('mute').textContent='Som: '+(mute?'desligado':'ligado')};
 $('pz').onclick=()=>press('PAUSE');
 $('sp').onclick=()=>start(true);
-const FORM_URL='COLE_AQUI_O_LINK_DO_FORMS';
+const FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSdKIxLYb9ce8bOmAv4HIQhyDfxhp-Q9W8UjDciq28URoJ27HA/viewform';
 $('rate').onclick=()=>{if(!/^https?:/.test(FORM_URL)){alert('Falta colar o link do Google Forms na constante FORM_URL do arquivo.');return}window.open(FORM_URL,'_blank','noopener')};
 $('ctl').onclick=()=>{const g=document.body.classList.toggle('gest');$('ctl').textContent='Controles: '+(g?'gestos':'botões')};
 const mc=$('main');let g0=null;
